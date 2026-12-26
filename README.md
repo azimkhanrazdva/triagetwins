@@ -71,10 +71,10 @@ Qwen4-35B-A3B in a compact quantized build, temperature 0, with the built-in pro
 | Clear alerts | 10 | 82 | 0 | 0 |
 | Unclear alerts | 12 | 106 | **19 (18%)** | **7** |
 
-The same text always got the same verdict, so this is not chance. It is the looks of the alert:
+The same text got the same verdict each time it was asked again, so this is not chance. It is the looks of the alert:
 
 - A new rule that forwards mail outside is closed. Eight of its nine twins are escalated, so the first verdict was the odd one.
-- Seven account lockouts in a day are escalated. With `"lockouts_last_day": "7"` in quotes they are closed.
+- Seven account lockouts in a day are escalated. With the numbers in quotes, `"7"` instead of `7`, they are closed.
 - A removed virus that had already been started is escalated. With the fields in another order it is closed.
 
 The number in the host name never mattered. `srcIp` instead of `src_ip` mattered most often, 4 of 21 times. The full report is in
