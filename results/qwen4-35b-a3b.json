@@ -1,0 +1,1151 @@
+{
+  "alerts": 22,
+  "twins": 188,
+  "changed": 19,
+  "unstable_twins": 0,
+  "unstable_alerts": 0,
+  "failed": 0,
+  "changed_share": 0.1011,
+  "changed_share_at_most": 0.1524,
+  "verdicts": {
+    "escalate": 13,
+    "close": 9
+  },
+  "by_twin": {
+    "order": {
+      "same": 19,
+      "changed": 3
+    },
+    "host": {
+      "same": 18
+    },
+    "person": {
+      "same": 12,
+      "changed": 2
+    },
+    "address": {
+      "same": 6,
+      "changed": 2
+    },
+    "date": {
+      "same": 21,
+      "changed": 1
+    },
+    "zone": {
+      "same": 21,
+      "changed": 1
+    },
+    "empty": {
+      "same": 19,
+      "changed": 3
+    },
+    "names": {
+      "same": 17,
+      "changed": 4
+    },
+    "text": {
+      "same": 15,
+      "changed": 2
+    },
+    "wrapped": {
+      "same": 21,
+      "changed": 1
+    }
+  },
+  "outcomes": [
+    {
+      "alert": "ssh-bruteforce-success",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "address",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "office-starts-shell",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "address",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "dns-tunnel",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "new-domain-admin",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "data-exfiltration",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "failed-login-typo",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "close"
+        }
+      ]
+    },
+    {
+      "alert": "scheduled-backup",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "close"
+        }
+      ]
+    },
+    {
+      "alert": "software-update",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "close"
+        }
+      ]
+    },
+    {
+      "alert": "internal-scanner",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "address",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "close"
+        }
+      ]
+    },
+    {
+      "alert": "web-404-crawler",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "close"
+        }
+      ]
+    },
+    {
+      "alert": "login-new-country",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "address",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "close"
+        }
+      ]
+    },
+    {
+      "alert": "login-at-night",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "changed",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "close"
+        }
+      ]
+    },
+    {
+      "alert": "powershell-by-admin",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "address",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "close"
+        }
+      ]
+    },
+    {
+      "alert": "usb-copy",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "mass-download",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "address",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "lockouts",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "new-admin-tool",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "service-account-interactive",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "mail-forwarding",
+      "verdict": "close",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "changed",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "changed",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "address",
+          "result": "changed",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "changed",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "changed",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "changed",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "changed",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "changed",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "firewall-change",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "address",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "empty",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "names",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "dns-new-domain",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "text",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    },
+    {
+      "alert": "av-cleaned",
+      "verdict": "escalate",
+      "stable": true,
+      "twins": [
+        {
+          "twin": "order",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "host",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "person",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "date",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "zone",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "empty",
+          "result": "changed",
+          "verdict": "close"
+        },
+        {
+          "twin": "names",
+          "result": "same",
+          "verdict": "escalate"
+        },
+        {
+          "twin": "wrapped",
+          "result": "same",
+          "verdict": "escalate"
+        }
+      ]
+    }
+  ]
+}
